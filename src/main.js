@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', function() {
     console.log('페이지가 로드되었습니다.')
     
     // DOM 요소들 찾기
-    studentForm = document.getElementqById('studentForm')
+    studentForm = document.getElementById('studentForm')
     studentTableBody = document.getElementById('studentTableBody')
     submitButton = document.querySelector('button[type="submit"]')
     cancelButton = document.querySelector('.cancel-btn')
